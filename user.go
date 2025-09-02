@@ -4,7 +4,7 @@ import "fmt"
 
 // Définition de la structure User avec des champs privés
 type User struct {
-	name  string
+	Name  string
 	age   int
 	email string
 	city  string
